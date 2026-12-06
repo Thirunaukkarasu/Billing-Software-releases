@@ -1,67 +1,7 @@
-BillingSoftware v2.3.0
+BillingSoftware v2.4.0
 
-Changes since v2.2.0:
-- Product Listing and filter issue fixed
-- Note the decision to keep the ledger's debit/credit signs as they are
-- Let the ledger list's selected-row colour reach the Record column edge
-- Fix invisible text in tabbed screens and the ledgers' dead filter dropdown
-- Keep grid columns readable and windows usable on a small screen with real data
-- Make pages and dialogs fit a 1366x768 laptop at 125% scaling
-- Fix grid columns that were cut off or hidden on a 1366px screen
-- Show the app's own dialog instead of plain Windows message boxes
-- Use the app's dialog for the invoice-reading prompt; fix item count
-- Add designed brand posts for Instagram and WhatsApp in Tamil, Hindi and English
-- Fix the invoice review window and shrink large phone photos before OCR
-- Add four voiced Tamil and English reels: UPI QR, expiry alerts, WhatsApp bills, Tamil screens
-- Add a customer support page and lead follow-up tracking to admin
-- Make AI story videos easier: npm run new, a feature library and short video files
-- Add four AI story scripts with ready prompts and their video files
-- Add a clip scene so AI-made or phone videos get our hook, screen and end card
-- Add an admin page to give Windows licences and Mobile Pro
-- Add admin Overview, Subscriptions and Businesses pages
-- Add captions, text cards and six trending reel formats to the no-code maker
-- Add 20 characters, 9 shop types, 8 voices, 12 poses, 9 faces, 12 items and 12 sounds
-- Add a no-code video maker: one JSON file per video, npm run make
-- Show the real app version on the login screen
-- Add configuration reference: every setting, its purpose and what to change together
-- Add APK build guide, manual deployment scripts and refresh status docs
-- Add a refund and cancellation policy page
-- Replace placeholders with BillPetti, AlamGovind Technologies, billpetti.com and support@billpetti.com
-- Add people videos with human-style characters and Instagram posts
-- Set the website address to https://billpetti.com
-- Show billpetti.com on every promo end card and the share image
-- Add Hindi and English story videos, hooks and an attention layer
-- Correct the video count in the promo README and skill (22, not 25)
-- Voice every promo video in Tamil, add 10 story videos, improve the skill
-- Record Tamil voice line lengths and tidy the talking mouth
-- Add Tamil-voiced story videos and the voice pipeline
-- Add PromoVideos: animated promo, Tamil and story videos in code
-- Finish the BillPetti rename and fix the Products Incl. Tax borders
-- Rename to BillPetti and fix sign-in and repeat checkout
-- Show the current plan in the desktop app
-- Fix website and cloud dashboard validation bugs
-- Record the bill and purchase save test results
-- Move login and save transactions out of the screens (ARC-01)
-- Record the real-app test results
-- Harden updates and fix errors found in the logs (SEC-02)
-- Close the Owner takeover and role check gaps (SEC-03)
-- Bump xunit.runner.visualstudio from 2.5.7 to 4.0.1
-- Use one rounding rule and fix challan invoices (DAT-06)
-- Read invoices through the Cloud API (SEC-01)
-- Add a local secret scan before commits (SEC-01)
-- Bump xunit from 2.7.0 to 2.9.3
-- Bump QRCoder from 1.6.0 to 1.9.0
-- Dependabot: never propose PDFsharp 6.3 or later
-- Bump Newtonsoft.Json from 13.0.1 to 13.0.4
-- Bump Microsoft.NET.Test.Sdk from 17.9.0 to 18.12.0
-- Bump Anthropic from 13.9.0 to 13.12.0
-- Bump @astrojs/sitemap from 3.7.5 to 3.7.6 in /Web
-- Bump astro from 7.4.12 to 7.4.13 in /Web
-- CI: switch off tests in Release and the API deploy for now
-- CI: run everyday checks locally to save Actions minutes
-- Phone: refuse damaged backups before a restore (PH-05)
-- Mobile Pro through Google Play Billing
-- Sales returns restock the exact serial numbers (DAT-09)
-- Products: show price with GST in popup, highlight Incl. Tax column
-- Security: smaller hardening items (SEC-22)
-- BillImport: keep the Brands table in step with product brands
+Changes since v2.3.0:
+- Complete mobile workflows and restore account subscriptions
+- Improve mobile billing and add UPI collection controls
+- Improve purchase entry and add shop sharing and refund controls
+- Add three bilingual live-action BillPetti reels
