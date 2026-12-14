@@ -1,7 +1,8 @@
-BillingSoftware v2.4.0
+BillingSoftware v2.4.1
 
-Changes since v2.3.0:
-- Complete mobile workflows and restore account subscriptions
-- Improve mobile billing and add UPI collection controls
-- Improve purchase entry and add shop sharing and refund controls
-- Add three bilingual live-action BillPetti reels
+Changes since v2.4.0:
+- Improve mobile billing, Windows lookup, and website indexing
+- Add held bills, saved bill editing, and payment review
+- Improve phone onboarding and add compact billing
+- Add descriptive alt text to website logos
+- Add mobile purchasing workflows and isolate scan quotas
