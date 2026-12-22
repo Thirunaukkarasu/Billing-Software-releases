@@ -1,8 +1,13 @@
-BillingSoftware v2.4.1
+BillingSoftware v2.4.2
 
-Changes since v2.4.0:
-- Improve mobile billing, Windows lookup, and website indexing
-- Add held bills, saved bill editing, and payment review
-- Improve phone onboarding and add compact billing
-- Add descriptive alt text to website logos
-- Add mobile purchasing workflows and isolate scan quotas
+Changes since v2.4.1:
+- Run cross-platform release checks and validate Android listing assets
+- Clear account-linked voice and alert records and prepare Play listing assets
+- Clarify website privacy and refund policies and prepare legal pages for release
+- Show Windows cloud status, improve setup and backups, and block API keys in JSON
+- Improve mobile workflows and sync Play purchases across screens in 0.1.8
+- Bump Android tester build to 0.1.7
+- Fix mobile sign-in, shop selection and back navigation
+- Add mobile Business tools and prepare BillPetti for release
+- Add smart mobile billing, Windows sync and WhatsApp order management
+- Guard unsaved purchases and fix the Unit dropdown
